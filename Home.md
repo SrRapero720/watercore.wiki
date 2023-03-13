@@ -8,11 +8,11 @@ If in the future it becomes problematic, I will start writing the Wiki in Spanis
 Enough intro. Time to learn about WATERCoRE
 
 
-## Add WATERCoRE in your Server/Modpack
+# Add WATERCoRE in your Server/Modpack
 Yes, you can add my mod in your modpack. thats why I publish WATERCoRE in Curseforge in first place.
 Enter to: https://beta.curseforge.com/minecraft/mc-mods/watercore and download jar or use CF Install button (only if have CF client)
 
-## Add WATERCoRE in your mod
+# Add WATERCoRE in your mod
 
 **CURSEMAVEN**
 Add cursemaven in your repositories list
@@ -37,7 +37,7 @@ implementation fg.deobf("curse.maven:watercore-782432:<versionID>")
 Sync, and done, start using WATERCoRE as dependency
 
 
-## Configuration
+# Configuration
 Enter to `miServerFolder/myworld/serverconfig` and find the "watercore-server.toml" file.
 Here you can change everything. Config file is documented
 
