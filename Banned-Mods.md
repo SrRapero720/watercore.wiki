@@ -10,5 +10,4 @@ I do this in case a resolution cannot be reached and prevent the end user from b
 # ¿How can you UNBAN your mod?
 * Easy: Patch your mod fixing incompatibility issue (everyone's happy)
 * Middle: Another fight round against bug/issue
-* Satan: Create a mixin and disable your ban (`me.srrapero720.watercore.internal.WaterBans`)
 
